@@ -1,2 +1,0 @@
-- [ABC](https://github.com/gallochris/caRolina/wiki/ABC)
-- [Home] 
